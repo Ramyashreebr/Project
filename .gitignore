@@ -1,0 +1,27 @@
+# Dependencies
+node_modules
+
+# Environment variables
+.env
+**/.env
+
+# Logs
+*.log
+
+# Build outputs
+frontend/build
+dist
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode
+.idea
+
+# Backend dependencies (optional safety)
+BE/node_modules
+
+
+# Frontend dependencies (optional safety)
+frontend/node_modules
